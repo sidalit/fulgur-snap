@@ -41,7 +41,7 @@ Manage preferences in the app. Settings and themes are stored in `~/snap/fulgur/
 | Private keys in your host `~/.ssh` directory | `sudo snap connect fulgur:ssh-keys` |
 | Files on removable storage | `sudo snap connect fulgur:removable-media` |
 
-Synchronization requires a running desktop keyring and a [Fulgurant server](https://github.com/fulgur-app/fulgurant). SSH/SFTP supports passwords or explicitly selected key files; trusted host keys are stored in `~/snap/fulgur/current/.ssh/known_hosts`.
+Synchronization requires a running desktop keyring and a [Fulgurant server](https://github.com/fulgur-app/Fulgurant). SSH/SFTP supports passwords or explicitly selected key files; trusted host keys are stored in `~/snap/fulgur/current/.ssh/known_hosts`.
 
 ## Limitations
 
